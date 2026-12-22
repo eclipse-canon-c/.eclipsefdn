@@ -26,6 +26,7 @@ orgs.newOrg('iot.threadx.canon-c', 'eclipse-canon-c') {
       description: "A semantic standard library for verified C — with explicit, composable verified primitives that can scale.",
       has_discussions: true,
       homepage: "",
+      private_vulnerability_reporting_enabled: true,
       secret_scanning: "disabled",
       secret_scanning_push_protection: "disabled",
       topics+: [
